@@ -4,7 +4,7 @@
 import Foundation
 
 extension String {
-    func testFunction(){
+    public func testFunction(){
         print("TEST")
     }
 }
